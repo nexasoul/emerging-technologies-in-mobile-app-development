@@ -26,7 +26,7 @@ Digital wallets in the form of an app are believed to be the core unit of nowada
 #8 Cloud Integration for Mobile App Development:
 A cloud app does not use mobile device storage and runs directly from the Internet. It could be started using a web link. It is not the same as a mobile web site, but, in some cases, cloud app can be used offline.
 
-Staying ahead of these technological shifts is essential for creating apps that truly resonate with the modern, time-conscious user. If you are looking to develop a mobile app for your business or simply wish to discuss the feasibility of these technologies for your project, feel free to contact us.
+Staying ahead of these technological shifts is essential for creating apps that truly resonate with the modern, time-conscious user. If you are looking to develop a mobile app for your business or simply wish to discuss the feasibility of these technologies for your project, feel free to [contact us](https://nexasoul.com/).
 
 
 
